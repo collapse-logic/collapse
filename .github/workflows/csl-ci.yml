@@ -22,7 +22,7 @@ jobs:
         run: |
           python -u mathematical_proof_system.py
       - name: Upload .cslx
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: cslx
           path: mathematical_proof_system.py.cslx
